@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 512">
+<g id="icon" transform="translate(104 112) scale(0.5625)"><path d="M62 186L150 392" stroke="#1f9d7a" stroke-width="62" stroke-linecap="round" fill="none"/><path d="M150 392L252 236" stroke="#e07a2f" stroke-width="62" stroke-linecap="round" fill="none"/><path d="M252 236L348 370" stroke="#1f6fe0" stroke-width="62" stroke-linecap="round" fill="none"/><path d="M348 370L450 112" stroke="#a03ab0" stroke-width="62" stroke-linecap="round" fill="none"/></g>
+<g id="wordmark"><text x="444" y="328" font-family="Inter, -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="206" font-weight="650" letter-spacing="-6" fill="#37352f">Wani</text></g>
+</svg>
