@@ -1,0 +1,27 @@
+.DS_Store
+
+# Real data (lives outside the repo, e.g. ~/Wani Data/) - never commit
+Wani Data/
+data/
+settings.json
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Tool caches
+.pytest_cache/

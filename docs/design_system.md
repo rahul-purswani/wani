@@ -166,7 +166,7 @@ Use `text-wrap: balance` on headings and `pretty` on body. Line length under 80 
 | Block gap `--gap` | 40px comfortable, 28px compact |
 | Block top padding `--padc` | 20px comfortable, 14px compact |
 | Page padding | `34px clamp(20px, 4vw, 56px) 100px`, max width 1120px |
-| Sidebar | 232px wide, becomes an icon rail below 980px |
+| Sidebar | 208px wide (changed from 232px, Dec 19, 2026). Collapses to a 60px icon rail with a button, always a rail below 980px |
 | Field gap | 14px between rows, 16px between columns, 6px label to input |
 
 Shadows are only for things that float. Cards, tiles and tables have **no** shadow, only a border.

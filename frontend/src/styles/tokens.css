@@ -1,0 +1,151 @@
+/* Design tokens from docs/design_system.md. Do not hard-code hex in components. */
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/inter-latin-ext-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./fonts/inter-latin-wght-normal.woff2") format("woff2-variations");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  color-scheme: light;
+  /* 4.1 Surfaces and ink */
+  --bg: #ffffff;
+  --side: #f7f7f5;
+  --panel-2: #f7f7f5;
+  --line: #e9e9e7;
+  --line-strong: #d3d2ce;
+  --hover: #f1f1ef;
+  --ink: #37352f;
+  --ink-2: #787774;
+  --ink-3: #a5a39f;
+
+  /* 4.2 Money areas */
+  --income: #1f9d7a;
+  --expense: #e07a2f;
+  --savings: #1f6fe0;
+  --invest: #a03ab0;
+  --cash: #b8841a;
+  --neutral: #8b8a86;
+
+  /* 4.3 Page role (default: Summary) */
+  --role: var(--ink);
+  --role-ink: #ffffff;
+
+  /* 4.4 Tints (rich) */
+  --tint: 20%;
+  --tint-line: 40%;
+
+  /* 4.5 Status */
+  --good: #1a7f4b;
+  --warn: #a86a00;
+  --bad: #c4372f;
+
+  /* 4.6 Deduction greys */
+  --ded1: #9b9a96;
+  --ded2: #b6b5b1;
+  --ded3: #cfcecb;
+
+  /* 6 Space and shape */
+  --r: 6px;
+  --rt: 4px;
+  --r-lg: 8px;
+  --r-xl: 10px;
+  --row: 38px;
+  --gap: 40px;
+  --padc: 20px;
+  --sidebar-w: 208px;
+
+  --shadow-seg: 0 1px 2px rgba(0, 0, 0, 0.14);
+  --shadow-pop: 0 8px 24px rgba(15, 15, 15, 0.16);
+  --shadow-panel: -12px 0 32px rgba(0, 0, 0, 0.12);
+  --shadow-dialog: 0 20px 60px rgba(0, 0, 0, 0.25);
+  --scrim: rgba(0, 0, 0, 0.28);
+}
+
+/* Dark: explicit choice, or system setting when no choice is stored */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #191919;
+  --side: #202020;
+  --panel-2: #252525;
+  --line: #2f2f2f;
+  --line-strong: #454545;
+  --hover: #2a2a2a;
+  --ink: #ebebea;
+  --ink-2: #9b9a97;
+  --ink-3: #6b6a67;
+  --income: #00a888;
+  --expense: #e76624;
+  --savings: #2b83f0;
+  --invest: #b050c0;
+  --cash: #d28e05;
+  --neutral: #8a8987;
+  --role-ink: #0f0f0f;
+  --tint: 15%;
+  --tint-line: 34%;
+  --good: #3dbd7d;
+  --warn: #e0a030;
+  --bad: #ef6a62;
+  --ded1: #6f6e6b;
+  --ded2: #555452;
+  --ded3: #403f3d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    color-scheme: dark;
+    --bg: #191919;
+    --side: #202020;
+    --panel-2: #252525;
+    --line: #2f2f2f;
+    --line-strong: #454545;
+    --hover: #2a2a2a;
+    --ink: #ebebea;
+    --ink-2: #9b9a97;
+    --ink-3: #6b6a67;
+    --income: #00a888;
+    --expense: #e76624;
+    --savings: #2b83f0;
+    --invest: #b050c0;
+    --cash: #d28e05;
+    --neutral: #8a8987;
+    --role-ink: #0f0f0f;
+    --tint: 15%;
+    --tint-line: 34%;
+    --good: #3dbd7d;
+    --warn: #e0a030;
+    --bad: #ef6a62;
+    --ded1: #6f6e6b;
+    --ded2: #555452;
+    --ded3: #403f3d;
+  }
+}
+
+/* 4.3 Page colour: set data-page on the page wrapper */
+[data-page="income"] { --role: var(--income); }
+[data-page="expenses"] { --role: var(--expense); }
+[data-page="savings"] { --role: var(--savings); }
+[data-page="investments"] { --role: var(--invest); }
+[data-page="summary"] { --role: var(--ink); }
+/* Summary dark: role-ink is #191919 */
+:root[data-theme="dark"] [data-page="summary"] { --role-ink: #191919; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [data-page="summary"] { --role-ink: #191919; }
+}
+
+/* Compact density */
+:root[data-density="compact"] {
+  --row: 32px;
+  --gap: 28px;
+  --padc: 14px;
+}

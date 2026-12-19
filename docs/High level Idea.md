@@ -7,7 +7,7 @@ I want to build an app for me and my wife where we can track our finances. I wan
 - Canada. Province not fixed yet, so nothing is tied to one province.
 - Financial year = calendar year unless we change it.
 - The app is not running all the time.
-- Currencies: CAD, USD and INR. Any amount can be in any of them, and every amount is shown in its original currency, in CAD at the time of the entry, and in CAD today.
+- Currencies: CAD, USD and INR. Any amount can be in any of them, and every amount is shown in its original currency and in CAD at the time of the entry. CAD today is shown for money we still hold (Savings and Investments, later Net Worth and Goals). For Expenses and Income it appears only in the hover detail.
 
 ## Pages for v1 (high level)
 Each page has two parts: **Log** (we enter data at the weekend session) and **Analyze** (charts and totals). Analysis uses the same ranges everywhere: last week, 2 weeks, month, 3 months, 6 months, this financial year, last year. Everything can be filtered by person (me, wife, shared).
